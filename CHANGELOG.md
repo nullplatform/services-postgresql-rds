@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.1](https://github.com/nullplatform/services-postgresql-rds/compare/v0.7.0...v0.7.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency opentofu/opentofu to v1.13.11 ([#69](https://github.com/nullplatform/services-postgresql-rds/issues/69)) ([b83174f](https://github.com/nullplatform/services-postgresql-rds/commit/b83174fbed3afebc06539f5264f973d0f7a7a38a))
+
 ## [0.7.0](https://github.com/nullplatform/services-postgresql-rds/compare/v0.6.5...v0.7.0) (2026-11-20)
 
 
