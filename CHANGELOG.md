@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.2](https://github.com/nullplatform/services-postgresql-rds/compare/v0.7.1...v0.7.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump nullplatform/scopes/worker-bridge from 2.0.7 to 2.0.9 ([#70](https://github.com/nullplatform/services-postgresql-rds/issues/70)) ([3ea60b1](https://github.com/nullplatform/services-postgresql-rds/commit/3ea60b14528dbc55a00b5c223689c7874e316704))
+
 ## [0.7.1](https://github.com/nullplatform/services-postgresql-rds/compare/v0.7.0...v0.7.1) (2026-12-09)
 
 
